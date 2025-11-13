@@ -9,27 +9,6 @@
                 <div class="nav-toggle"></div>
             </div>
             <div class="nav-menus-wrapper" style="transition-property: none;">
-                <ul class="nav-menu">
-
-                    <li class="active"><a href="#">خانه</a>
-
-                    </li>
-
-
-                    <li><a href="#">دوره های آموزشی<span class="submenu-indicator"></span></a>
-                        <ul class="nav-dropdown nav-submenu">
-                            <li><a href="course.html"> دوره طراحی وب </a></li>
-                            <li><a href="course.html"> دوره جاوااسکریپت  </a></li>
-                            <li><a href="course.html"> دوره ری اکت  </a></li>
-                            <li><a href="course.html"> دوره لاراول  </a></li>
-                            <li><a href="course.html"> دوره PHP  </a></li>
-                            <li><a href="course.html"> دوره پلاگین نویسی وردپرس  </a></li>
-
-                            <li><a href="#"> دوره طراحی قالب وردپرس  </a></li>
-                        </ul>
-                    </li>
-                    <li><a href="contact.html">تماس با ما</a></li>
-                </ul>
                 <?php if (is_user_logged_in()): ?>
                     <ul class="nav-menu align-to-left">
 
