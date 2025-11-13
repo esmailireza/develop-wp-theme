@@ -17,3 +17,31 @@ function remove_img_attr($html){
     return preg_replace('/(width|height)="\d+"\s/',replacement: "",subject: $html);
 }
 add_filter('post_thumbnail_html','remove_img_attr');
+
+// logo site
+function devtheme_setup() {
+    add_theme_support('custom-logo');
+
+    // define logo size
+    add_image_size('theme-logo', 120, 40, true);
+}
+add_action('after_setup_theme', 'devtheme_setup');
+
+// Determine the size of the logo
+function custom_logo_size( $html ) {
+    $custom_logo_id = get_theme_mod('custom_logo');
+
+    $image = wp_get_attachment_image(
+        $custom_logo_id,
+        'theme-logo',
+        false,
+        array(
+            'class' => 'custom-logo',
+            'alt'   => get_bloginfo('name'),
+            'loading' => 'lazy',
+        )
+    );
+
+    return $image;
+}
+add_filter('get_custom_logo', 'custom_logo_size');

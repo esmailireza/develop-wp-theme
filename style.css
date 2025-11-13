@@ -10255,3 +10255,7 @@ a._cr_detail_arrow {
 .menu-item .dropdown-toggle:after{
     content: unset;
 }
+
+.custom-logo{
+    margin: 25px;
+}

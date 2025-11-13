@@ -3,9 +3,13 @@
     <div class="container">
         <nav id="navigation" class="navigation navigation-landscape">
             <div class="nav-header">
-                <a class="nav-brand" href="#">
-                    <img src="<?php echo get_template_directory_uri().'/assets/image/logo.png' ?>" class="logo" alt="" />
-                </a>
+                <?php
+                if ( has_custom_logo() ) {
+    the_custom_logo();
+} else {
+    echo '<h1>'. get_bloginfo('name') .'</h1>';
+}
+?>
                 <div class="nav-toggle"></div>
             </div>
             <div class="nav-menus-wrapper" style="transition-property: none;">
